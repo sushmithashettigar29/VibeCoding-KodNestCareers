@@ -1,0 +1,2 @@
+// Resume feature - placeholder
+export {};

@@ -1,0 +1,25 @@
+{
+  "name": "@kodnest/worker",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "lint": "eslint src",
+    "test": "echo \"Tests placeholder\"",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@kodnest/db": "workspace:*",
+    "@kodnest/shared": "workspace:*",
+    "@kodnest/config": "workspace:*",
+    "@kodnest/events": "workspace:*",
+    "@kodnest/ai-gateway": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0",
+    "eslint": "^8.0.0"
+  }
+}

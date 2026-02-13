@@ -1,0 +1,2 @@
+// Shared errors - placeholder
+export {};

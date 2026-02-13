@@ -1,0 +1,23 @@
+{
+  "name": "kodnest-careers",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "clean": "turbo run clean --force",
+    "db:generate": "pnpm --filter @kodnest/db exec prisma generate",
+    "db:migrate": "pnpm --filter @kodnest/db exec prisma migrate dev",
+    "db:push": "pnpm --filter @kodnest/db exec prisma db push",
+    "docker:up": "docker compose -f docker-compose.local.yml up -d",
+    "docker:down": "docker compose -f docker-compose.local.yml down"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0"
+  },
+  "packageManager": "pnpm@9.14.2",
+  "engines": {
+    "node": ">=20"
+  }
+}

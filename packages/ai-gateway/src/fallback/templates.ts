@@ -1,0 +1,2 @@
+// Fallback templates - placeholder
+export {};

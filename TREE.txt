@@ -1,0 +1,160 @@
+D:\4MT22CS171\8TH-SEM\Kodnest\Projects\VibeCoding
+|
++-- .env.example
++-- .gitignore
++-- package.json
++-- pnpm-workspace.yaml
++-- README.md
++-- turbo.json
++-- docker-compose.local.yml
+|
++-- apps/
+|   +-- web/
+|   |   +-- next.config.ts
+|   |   +-- package.json
+|   |   +-- tsconfig.json
+|   |   +-- src/
+|   |   |   +-- app/
+|   |   |   |   +-- layout.tsx
+|   |   |   |   +-- page.tsx
+|   |   |   |   +-- (auth)/
+|   |   |   |   |   +-- layout.tsx
+|   |   |   |   |   +-- page.tsx
+|   |   |   |   +-- (dashboard)/
+|   |   |   |   |   +-- layout.tsx
+|   |   |   |   |   +-- page.tsx
+|   |   |   |   +-- api/
+|   |   |   |   +-- v1/
+|   |   |   |       +-- route.ts
+|   |   |   +-- features/
+|   |   |   |   +-- auth-profile/index.ts
+|   |   |   |   +-- job-tracker/index.ts
+|   |   |   |   +-- readiness/index.ts
+|   |   |   |   +-- resume/index.ts
+|   |   |   |   +-- notifications/index.ts
+|   |   |   |   +-- analytics/index.ts
+|   |   |   +-- components/ui/index.ts
+|   |   |   +-- lib/index.ts
+|   |   +-- tests/
+|   |       +-- unit/.gitkeep
+|   |       +-- integration/.gitkeep
+|   |       +-- e2e/.gitkeep
+|   |
+|   +-- worker/
+|       +-- package.json
+|       +-- tsconfig.json
+|       +-- src/
+|       |   +-- main.ts
+|       |   +-- queues/index.ts
+|       |   +-- jobs/
+|       |   |   +-- ingestion/index.ts
+|       |   |   +-- relevance/index.ts
+|       |   |   +-- readiness/index.ts
+|       |   |   +-- resume/index.ts
+|       |   |   +-- notifications/index.ts
+|       |   |   +-- analytics/index.ts
+|       |   +-- schedulers/index.ts
+|       |   +-- connectors/job-sources/index.ts
+|       |   +-- providers/
+|       |   |   +-- ai/index.ts
+|       |   |   +-- email/index.ts
+|       |   |   +-- storage/index.ts
+|       +-- tests/
+|           +-- unit/.gitkeep
+|           +-- integration/.gitkeep
+|
++-- packages/
+|   +-- db/
+|   |   +-- package.json
+|   |   +-- tsconfig.json
+|   |   +-- prisma/
+|   |   |   +-- schema.prisma
+|   |   |   +-- migrations/.gitkeep
+|   |   +-- src/
+|   |       +-- client.ts
+|   |       +-- repositories/.gitkeep
+|   |
+|   +-- modules/
+|   |   +-- auth-profile/
+|   |   |   +-- package.json
+|   |   |   +-- tsconfig.json
+|   |   |   +-- src/
+|   |   |       +-- index.ts
+|   |   |       +-- domain/.gitkeep
+|   |   |       +-- application/.gitkeep
+|   |   |       +-- infrastructure/.gitkeep
+|   |   |       +-- contracts/.gitkeep
+|   |   +-- job-tracker/  (same layout)
+|   |   +-- readiness/    (same layout)
+|   |   +-- resume/       (same layout)
+|   |   +-- notifications/ (same layout)
+|   |   +-- analytics/    (same layout)
+|   |
+|   +-- ai-gateway/
+|   |   +-- package.json
+|   |   +-- tsconfig.json
+|   |   +-- src/
+|   |       +-- index.ts
+|   |       +-- model-router.ts
+|   |       +-- providers/
+|   |       |   +-- openrouter.free.ts
+|   |       |   +-- groq.free.ts
+|   |       |   +-- huggingface.ts
+|   |       +-- fallback/
+|   |       |   +-- rule-based.ts
+|   |       |   +-- templates.ts
+|   |       +-- cache/prompt-cache.ts
+|   |       +-- prompt-templates/.gitkeep
+|   |
+|   +-- events/
+|   |   +-- package.json
+|   |   +-- tsconfig.json
+|   |   +-- src/
+|   |       +-- index.ts
+|   |       +-- outbox.ts
+|   |       +-- event-types.ts
+|   |       +-- publishers/.gitkeep
+|   |
+|   +-- shared/
+|   |   +-- package.json
+|   |   +-- tsconfig.json
+|   |   +-- src/
+|   |       +-- index.ts
+|   |       +-- types/index.ts
+|   |       +-- errors/index.ts
+|   |       +-- logger/index.ts
+|   |       +-- utils/index.ts
+|   |       +-- validators/index.ts
+|   |
+|   +-- config/
+|       +-- package.json
+|       +-- tsconfig.json
+|       +-- src/
+|           +-- index.ts
+|           +-- env.ts
+|           +-- feature-flags.ts
+|           +-- security.ts
+|
++-- infra/
+|   +-- docker/
+|   |   +-- postgres/init.sql
+|   |   +-- redis/.gitkeep
+|   |   +-- mailpit/.gitkeep
+|   +-- scripts/
+|       +-- up-local.sh
+|       +-- down-local.sh
+|       +-- reset-local.sh
+|
++-- docs/
+|   +-- prd/README.md
+|   +-- architecture/README.md
+|   +-- runbooks/README.md
+|   +-- testing/README.md
+|
++-- assets/
+|   +-- brand/.gitkeep
+|   +-- fonts/.gitkeep
+|
++-- output/pdf/.gitkeep
++-- tmp/pdfs/.gitkeep
++-- scripts/README.md

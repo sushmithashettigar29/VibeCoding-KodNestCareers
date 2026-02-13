@@ -1,0 +1,2 @@
+// Outbox - placeholder
+export {};

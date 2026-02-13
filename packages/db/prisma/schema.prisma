@@ -1,0 +1,13 @@
+// KodNest Careers - Prisma schema (placeholder)
+// Run: pnpm db:generate / pnpm db:migrate
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Add models as needed (User, Job, Application, etc.)

@@ -1,0 +1,2 @@
+// Shared logger - placeholder
+export {};

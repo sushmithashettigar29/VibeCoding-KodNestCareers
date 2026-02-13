@@ -1,0 +1,2 @@
+// Resume module - placeholder
+export {};

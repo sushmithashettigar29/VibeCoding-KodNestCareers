@@ -1,0 +1,2 @@
+// AI gateway - placeholder
+export {};

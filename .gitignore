@@ -1,0 +1,47 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build / cache
+.next
+dist
+.turbo
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Test
+coverage
+.nyc_output
+
+# Misc
+tmp/*
+!tmp/pdfs/
+!tmp/pdfs/.gitkeep
+output/*
+!output/pdf/
+!output/pdf/.gitkeep
+*.pdf
+!docs/prd/*.pdf
+
+# Prisma
+packages/db/prisma/migrations/*_migration_lock.toml
